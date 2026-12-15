@@ -59,6 +59,7 @@ If you are interested, please email me at (**jiqunliu AT uwm.edu**) with your CV
 - **Book** "[Interactive IR user study design, evaluation, and reporting](http://www.morganclaypoolpublishers.com/catalog_Orig/product_info.php?products_id=1418)" published by Morgan & Claypool Publishers!
 
 ### Grants & Awards
+- **Northwestern Mutual Data Science Institute Paving ROADS Grant:** Privacy-Aware Multi-Agent AI Support for Equitable Financial Decisions. $49,953. PI: **Jiqun Liu**.
 - **DISC Nexus Seed Funding:** AI-enabled time-series modeling of daily functional organization to support early ADRD care. $25,000. PI: Ziming Liu (CS). co-PIs: **Jiqun Liu**, Yi Wu (CS), Tara Kalinedinst (HSC), Clarie Nouh (HSC).
 - **DFCAS Collaborative Research Faculty Fellowship (CRFF):** Development and feasibility evaluation of a Generative AI chatbot intervention to prevent intimate partner violence (IPV) in young adults: A mixed method study. $25,000. PI: Yu Lu (Health Sciences), **co-PI: Jiqun Liu**.
 - **IMLS National Leadership Grant:** Guaging library needs for integrating Generative AI into children's maker-based learning ($150,000, **PI: Jiqun Liu**, co-PI: Yong Ju Jung). 
@@ -72,22 +73,7 @@ If you are interested, please email me at (**jiqunliu AT uwm.edu**) with your CV
 - **NSF REU 2022:** Research Experience for Undergraduates (REU) supplemental award from the National Science Foundation (NSF) bias-aware user modeling in interactive IR project ($8,000, **PI: Jiqun Liu**)
 - **DISC Seed Fund 2022:** Active learning method for fair and useful Learning to Rank (LTR) in information retrieval, The Data Institute for Societal Challenges (DISC), University of Oklahoma ($9,800, **PI: Jiqun Liu**, Co-PI: Chao Lan)
 - **JFSF Summer 2022:** Junior Faculty Summer Fellowship Award: Assessing the reusability of session test collections in evaluating intelligent information retrieval systems, Colledge of Arts and Sciences, University of Oklahoma ($7,000, **PI: Jiqun Liu**)
-- **FIP 2022:** Faculty Investment Program Award: Toward expectation-based effectiveness metrics for adaptive whole session information retrieval evaluation, University of Oklahoma Office of the Vice President for Research and Partnerships ($15,000, **PI: Jiqun Liu**)
-- **National Science Foundation (NSF):** CRII:III: A bias-aware approach to modeling users in interactive information retrieval. ($174,959, **PI: Jiqun Liu**).
-- **JFF Summer 2021:** Junior Faculty Fellowship Program Award: Learning task type and states for adaptively supporting users in complex search tasks, University of Oklahoma Office of the Vice President for Research and Partnerships ($7,000, **PI: Jiqun Liu**)
-
-### Publications
-#### Selected Recent Work on Arxiv
-- Dima, V.D., **Liu, J.**, Yang, G.H. (2026). FrameRef: A framing dataset and simulation testbed for modeling bounded rational information health. [[paper](https://arxiv.org/pdf/2602.15273)]. 
-- Zhang, Y., An, J., Wang, Ben., Zhang, Y. & **Liu, J.**. (2025). Human-centered explainability in interactive information systems: A survey. [[paper](https://arxiv.org/abs/2507.02300v1)].
-- Dewan, M., **Liu, J.**, Gautam, A. & Shah, C. (2025). LLM-driven usefulness judgment for Web search evaluation. [[paper](https://arxiv.org/pdf/2504.14401)].
-- **Liu, J.**, Karimnazarov, J. & White, R. (2025). Trapped by expectations: Functional fixedness in LLM-enabled chat search. [[paper](https://arxiv.org/pdf/2504.02074)]. 
-
-#### Book
-- **Liu, J.** (2023). *A behavioral economics approach to interactive information retrieval: Understanding and supporting boundedly rational users.* Springer Nature. [[book](https://link.springer.com/book/9783031232282)]
-- **Liu, J.** & Shah, C. (2019). *Interactive IR user study design, evaluation, and reporting*. Synthesis Lecture on Information Concepts, Retrieval, and Services. Morgan & Claypool Publishers. [[book](https://www.morganclaypool.com/doi/10.2200/S00923ED1V01Y201905ICR067)]
-
-#### Refereed Journal Article
+- **FIP 2022:** Faculty Investment  
 - **Liu, J.** & He, J. (2026). The decoy dilemma in online medical information evaluation: A comparative study of credibility assessments by LLM and human judges. *ACM Transactions on Interactive Intelligent Systems*. **(ACM TiiS)**
 - **Liu, J.** (2026). Bounded minds, generative machines: Envisioning conversational AI that works with human heuristics and reduces bias risk. *Communications of the ACM*. **(CACM)**
 - Lei, J., Hu, L., Bu, Y. & **Liu, J.** (2025). Understanding teams and productivity in information retrieval research: Academia, industry, and cross-community collaborations. *Journal of Data and Information Science* **(JDIS)**.
