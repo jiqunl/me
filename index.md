@@ -73,7 +73,8 @@ If you are interested, please email me at (**jiqunliu AT uwm.edu**) with your CV
 - **NSF REU 2022:** Research Experience for Undergraduates (REU) supplemental award from the National Science Foundation (NSF) bias-aware user modeling in interactive IR project ($8,000, **PI: Jiqun Liu**)
 - **DISC Seed Fund 2022:** Active learning method for fair and useful Learning to Rank (LTR) in information retrieval, The Data Institute for Societal Challenges (DISC), University of Oklahoma ($9,800, **PI: Jiqun Liu**, Co-PI: Chao Lan)
 - **JFSF Summer 2022:** Junior Faculty Summer Fellowship Award: Assessing the reusability of session test collections in evaluating intelligent information retrieval systems, Colledge of Arts and Sciences, University of Oklahoma ($7,000, **PI: Jiqun Liu**)
-- **FIP 2022:** Faculty Investment  
+
+#### Refereed Journal Paper
 - **Liu, J.** & He, J. (2026). The decoy dilemma in online medical information evaluation: A comparative study of credibility assessments by LLM and human judges. *ACM Transactions on Interactive Intelligent Systems*. **(ACM TiiS)**
 - **Liu, J.** (2026). Bounded minds, generative machines: Envisioning conversational AI that works with human heuristics and reduces bias risk. *Communications of the ACM*. **(CACM)**
 - Lei, J., Hu, L., Bu, Y. & **Liu, J.** (2025). Understanding teams and productivity in information retrieval research: Academia, industry, and cross-community collaborations. *Journal of Data and Information Science* **(JDIS)**.
